@@ -16,6 +16,7 @@ plugins:
 - id: cloudbees-ssh-slaves
 - id: cloudbees-view-creation-filter
 - id: cloudbees-workflow-template
+- id: cloudbees-pipeline-policies
 - id: config-file-provider
 - id: email-ext
 - id: github-branch-source
