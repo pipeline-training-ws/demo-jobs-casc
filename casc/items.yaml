@@ -276,20 +276,20 @@ items:
   trigger:
     periodicFolderTrigger:
       interval: 1d
-- kind: cloudbeesTemplatedJob
-  catalog: Pipeline Template Catalog Examples
-  name: 05-PTC-job-MB
-  model: Pipeline-Tem.c3qk18.log-Examples/1-helloWorld-MB
-  attributes:
-  - type: CREDENTIALS
-    value: gh-app
-    key: githubToken
-  - type: string
-    value: sample-app-helloWorld
-    key: repoName
-  - type: string
-    value: pipeline-training-ws
-    key: organisation
+# - kind: cloudbeesTemplatedJob
+#   catalog: Pipeline Template Catalog Examples
+#   name: 05-PTC-job-MB
+#   model: Pipeline-Tem.c3qk18.log-Examples/1-helloWorld-MB
+#   attributes:
+#   - type: CREDENTIALS
+#     value: gh-app
+#     key: githubToken
+#   - type: string
+#     value: sample-app-helloWorld
+#     key: repoName
+#   - type: string
+#     value: pipeline-training-ws
+#     key: organisation
 - kind: folder
   name: 06-parallel-samples
   description: ''
